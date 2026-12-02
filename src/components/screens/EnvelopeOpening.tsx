@@ -20,7 +20,7 @@ interface EnvelopeOpeningProps {
  * 4. Central G&S wax seal (featuring intertwined golden engagement rings) illuminates and releases.
  * 5. Envelope flap visibly rotates backwards in 3D (-180deg).
  * 6. Invitation card visibly slides upwards from INSIDE the envelope pocket:
- *    - Both groom & bride names (GAGAN G. SHETTY & SINCHANA SHETTY) are 100% visible.
+ *    - Both groom & bride names (GAGAN G SHETTY & DR. SINCHANA J SHETTY) are 100% visible.
  *    - The date and venue are also 100% visible.
  *    - The front pocket holds the lower part of the card, creating an authentic layered effect.
  * 7. Card expands smoothly to fill the screen, calling onComplete to reveal the final InvitationScreen.
@@ -326,7 +326,7 @@ export const EnvelopeOpening: React.FC<EnvelopeOpeningProps> = ({ language, onCo
                     : 'font-cinzel text-sm sm:text-base font-bold'
                 } text-brown-deep tracking-wide leading-relaxed`}
               >
-                {isKannada ? 'ಡಾ. ಸಿಂಚನಾ ಜೆ ಶೆಟ್ಟಿ' : 'Dr.SINCHANA SHETTY'}
+                {isKannada ? 'ಡಾ. ಸಿಂಚನಾ ಜೆ ಶೆಟ್ಟಿ' : 'DR. SINCHANA J SHETTY'}
               </h2>
               <div className="w-12 h-[1px] bg-gradient-to-r from-transparent via-gold-champagne to-transparent mx-auto my-1.5" />
               <p className="text-[11.5px] font-serif italic text-brown-muted font-medium">

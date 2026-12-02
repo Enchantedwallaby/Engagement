@@ -5,7 +5,7 @@ export const INVITATION_DATA = {
     title: 'Groom',
   },
   bride: {
-    fullName: 'Dr.Sinchana J Shetty',
+    fullName: 'Dr. Sinchana J Shetty',
     kannadaName: 'ಸಿಂಚನಾ ಜೆ ಶೆಟ್ಟಿ',
     title: 'Bride',
   },

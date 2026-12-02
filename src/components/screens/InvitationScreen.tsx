@@ -128,7 +128,7 @@ export const InvitationScreen: React.FC<InvitationScreenProps> = ({ language }) 
             {/* Groom Name */}
             <div className="w-full py-0.5">
               <h2 className="font-kannada text-xl sm:text-2xl font-bold text-brown-deep tracking-wide leading-snug">
-                ಗಗನ್ ಜಿ. ಶೆಟ್ಟಿ
+                ಗಗನ್ ಜಿ ಶೆಟ್ಟಿ
               </h2>
             </div>
 
@@ -180,10 +180,10 @@ export const InvitationScreen: React.FC<InvitationScreenProps> = ({ language }) 
                 ತಮ್ಮ ಆಗಮನದ ನಿರೀಕ್ಷೆಯಲ್ಲಿ,
               </p>
               <p className="font-kannada text-xs sm:text-[13px] text-brown-deep font-semibold leading-snug">
-                ಗಣೇಶ್ ಶೆಟ್ಟಿ ಮತ್ತು ಕುಟುಂಬ
+                ಗಣೇಶ್ ಶೆಟ್ಟಿ ಮತ್ತು ಕುಟುಂಬಸ್ಥರು
               </p>
               <p className="font-kannada text-xs sm:text-[13px] text-brown-deep font-semibold leading-snug mt-0.5">
-                ಜಯಾನಂದ ಶೆಟ್ಟಿ ಮತ್ತು ಕುಟುಂಬ
+                ಜಯಾನಂದ ಶೆಟ್ಟಿ ಮತ್ತು ಕುಟುಂಬಸ್ಥರು
               </p>
             </div>
           </div>
@@ -208,7 +208,7 @@ export const InvitationScreen: React.FC<InvitationScreenProps> = ({ language }) 
             {/* Groom Name */}
             <div className="w-full py-0.5">
               <h2 className="font-cinzel text-xl sm:text-2xl font-bold tracking-wider text-brown-deep leading-snug uppercase">
-                GAGAN G. SHETTY
+                GAGAN G SHETTY
               </h2>
             </div>
 
@@ -222,7 +222,7 @@ export const InvitationScreen: React.FC<InvitationScreenProps> = ({ language }) 
             {/* Bride Name */}
             <div className="w-full py-0.5 mb-4 sm:mb-5">
               <h2 className="font-cinzel text-xl sm:text-2xl font-bold tracking-wider text-brown-deep leading-snug uppercase">
-                DR. SINCHANA JSHETTY
+                DR. SINCHANA J SHETTY
               </h2>
             </div>
 
