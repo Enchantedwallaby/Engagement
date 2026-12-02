@@ -71,8 +71,8 @@ export const LanguageSelection: React.FC<LanguageSelectionProps> = ({
         <div className="gsap-item mb-5 flex justify-center">
           <div className="w-16 h-16 rounded-full border border-gold-champagne/60 p-1 flex items-center justify-center bg-ivory/80 shadow-[0_2px_12px_rgba(197,164,109,0.12)]">
             <div className="w-full h-full rounded-full border border-gold-champagne/30 flex items-center justify-center">
-              <span className="font-cinzel text-lg tracking-widest text-brown-deep font-medium pl-0.5">
-                G<span className="text-gold-antique text-xs mx-1 font-serif italic">&amp;</span>S
+              <span className="flex items-center justify-center font-cinzel text-base text-brown-deep font-medium leading-none whitespace-nowrap">
+                G<span className="text-gold-antique text-[10px] mx-0.5 font-serif italic">&amp;</span>S
               </span>
             </div>
           </div>

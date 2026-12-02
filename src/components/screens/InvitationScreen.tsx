@@ -91,8 +91,8 @@ export const InvitationScreen: React.FC<InvitationScreenProps> = ({ language }) 
         <div className="mb-2.5 sm:mb-3.5 flex flex-col items-center">
           <div className="w-12 h-12 sm:w-13 sm:h-13 rounded-full border border-gold-champagne/60 p-1 flex items-center justify-center bg-cream/40 shadow-xs">
             <div className="w-full h-full rounded-full border border-gold-champagne/30 flex items-center justify-center">
-              <span className="font-cinzel text-sm sm:text-base tracking-widest text-brown-deep font-medium pl-0.5">
-                G<span className="text-gold-antique text-xs mx-0.5 font-serif italic">&amp;</span>S
+              <span className="flex items-center justify-center font-cinzel text-xs sm:text-sm text-brown-deep font-medium leading-none whitespace-nowrap">
+                G<span className="text-gold-antique text-[9px] mx-px font-serif italic">&amp;</span>S
               </span>
             </div>
           </div>
@@ -142,7 +142,7 @@ export const InvitationScreen: React.FC<InvitationScreenProps> = ({ language }) 
             {/* Bride Name */}
             <div className="w-full py-0.5 mb-3.5 sm:mb-4">
               <h2 className="font-kannada text-xl sm:text-2xl font-bold text-brown-deep tracking-wide leading-snug">
-                ಡಾ. ಸಿಂಚನಾ ಶೆಟ್ಟಿ
+                ಡಾ. ಸಿಂಚನಾ ಜೆ ಶೆಟ್ಟಿ
               </h2>
             </div>
 
@@ -192,8 +192,13 @@ export const InvitationScreen: React.FC<InvitationScreenProps> = ({ language }) 
              ENGLISH INVITATION LAYOUT (Formal, Elegant, Serif)
              ======================================================================= */
           <div className="w-full flex flex-col items-center">
+            {/* Auspicious Invocation */}
+            <p className="font-serif text-xs font-semibold text-gold-antique tracking-wider mb-2">
+              ॥ Om Shri Ganeshaya Namaha ॥
+            </p>
+
             {/* Header */}
-            
+
             {/* Introductory Invitation Text */}
             <p className="font-serif italic text-sm sm:text-[15px] text-brown-muted leading-relaxed max-w-[290px] mb-3">
               With immense pleasure and joy,<br />
@@ -217,7 +222,7 @@ export const InvitationScreen: React.FC<InvitationScreenProps> = ({ language }) 
             {/* Bride Name */}
             <div className="w-full py-0.5 mb-4 sm:mb-5">
               <h2 className="font-cinzel text-xl sm:text-2xl font-bold tracking-wider text-brown-deep leading-snug uppercase">
-                DR. SINCHANA SHETTY
+                DR. SINCHANA JSHETTY
               </h2>
             </div>
 

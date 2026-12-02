@@ -48,7 +48,7 @@ export const WaxSeal: React.FC<WaxSealProps> = ({ className = '', glowRef }) => 
         <div className="absolute inset-[2px] rounded-full border border-dashed border-gold-antique/50 pointer-events-none" />
 
         {/* Embossed G [Two Intertwined Golden Rings] S monogram */}
-        <div className="flex items-center justify-center font-cinzel text-brown-deep font-bold tracking-wider text-sm sm:text-base pl-0.5">
+        <div className="flex items-center justify-center font-cinzel text-brown-deep font-bold leading-none whitespace-nowrap text-xs sm:text-sm">
           <span
             style={{
               textShadow: '0 1px 0 rgba(255, 255, 255, 0.45), 0 -1px 1px rgba(73, 59, 45, 0.6)',

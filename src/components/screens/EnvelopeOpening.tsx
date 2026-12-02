@@ -294,8 +294,8 @@ export const EnvelopeOpening: React.FC<EnvelopeOpeningProps> = ({ language, onCo
             {/* Couple Monogram */}
             <div className="mb-2 flex flex-col items-center">
               <div className="w-10 h-10 rounded-full border border-gold-champagne/60 flex items-center justify-center bg-cream/50 shadow-xs mb-1">
-                <span className="font-cinzel text-xs font-semibold text-brown-deep tracking-wider">
-                  G<span className="text-gold-antique text-[9px] font-serif italic mx-0.5">&amp;</span>S
+                <span className="flex items-center justify-center font-cinzel text-[11px] font-semibold text-brown-deep leading-none whitespace-nowrap">
+                  G<span className="text-gold-antique text-[8px] font-serif italic mx-px">&amp;</span>S
                 </span>
               </div>
               <span className="text-[8.5px] tracking-[0.25em] text-gold-antique font-cinzel uppercase">
@@ -326,7 +326,7 @@ export const EnvelopeOpening: React.FC<EnvelopeOpeningProps> = ({ language, onCo
                     : 'font-cinzel text-sm sm:text-base font-bold'
                 } text-brown-deep tracking-wide leading-relaxed`}
               >
-                {isKannada ? 'ಡಾ. ಸಿಂಚನಾ ಶೆಟ್ಟಿ' : 'Dr.SINCHANA SHETTY'}
+                {isKannada ? 'ಡಾ. ಸಿಂಚನಾ ಜೆ ಶೆಟ್ಟಿ' : 'Dr.SINCHANA SHETTY'}
               </h2>
               <div className="w-12 h-[1px] bg-gradient-to-r from-transparent via-gold-champagne to-transparent mx-auto my-1.5" />
               <p className="text-[11.5px] font-serif italic text-brown-muted font-medium">
